@@ -12,27 +12,30 @@ BTR looks for a stock that initially demonstrates bullish momentum but then fail
 
 ## 2. C1 — Rejection candle
 
-C1 forms after the initial bullish momentum and signals rejection or weakness at higher prices.
+C1 forms during the initial bullish momentum phase, indicating rejection or weakness at higher price levels. On the 5-minute timeframe, C1 must meet one of the following conditions:
+
+- Form as the **second or third candle after market open**, regardless of candle direction.
+- If formed later, **C1 must be a bearish candle**.
 
 ## 3. C2 — Confirmation candle
 
-C2 must be the **very next candle immediately after C1**. It confirms that selling pressure has followed the rejection.
+C2 must be the **immediate next candle following C1** and must close below C1's low. This confirms that selling pressure has emerged following the rejection at higher price levels.
 
 ![C1_C2_eligible_candles.png](C1_C2_eligible_candles.png)
 
 ## 4. Entry-candle restriction
 
-**Do not enter during the first 4–5 candles after the trading session opens.(showeing better results with later entries)**
+**Avoid entering trades during the first 4–5 candles after market open, as early-session retracements are common and increase the likelihood of stop-loss hits. Livetesting indicates better results with entries taken later in the session.**
 
 
 ## 5. Entry rule
 
-Enter SHORT when price triggers below the **LOW of C2**.
+Enter a SHORT position when the price breaks below the **C2 Low**.
 
-- **Entry trigger:** C2 Low.
-- **Direction:** SHORT only.
-- **Trigger:** Intrabar price break below C2 Low.
-- If price does not break C2 Low, there is no entry.
+- **Entry Trigger:** C2 Low. If price retraces above C1 Low, shift the entry trigger to C1 Low.
+- **Direction:** SHORT positions only.
+- **Execution:** Trigger entry on an intrabar price break below the applicable entry level.
+
 
 ---
 
