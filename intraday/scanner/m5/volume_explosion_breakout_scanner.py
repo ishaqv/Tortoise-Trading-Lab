@@ -8,7 +8,7 @@ MAX_PRICE_CHANGE = 9.0
 MAX_OPENING_GAP_PCT = 3.0
 MAX_PARTICIPATION_RATE = 2.0
 MIN_VOLUME_MULTIPLIER = 7
-IDEAL_PARTICIPATION_RATE = 0.35
+IDEAL_PARTICIPATION_RATE = 1.0
 
 
 def is_volume_explosion_breakout_detected(breakout_candle, participation_rate, opening_gap_pct):
